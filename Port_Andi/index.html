@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Andi Rahmatullah</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- ICON -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav>
+      <div class="logo">Andi_R.</div>
+
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#aboutme">About Me</a></li>
+        <li><a href="#project">Project</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Pages</a></li>
+        <li><a href="#contac">Contact</a></li>
+      </ul>
+
+      <a href="#projectModal" class="nav-btn" id="openModal">
+        Start Project
+
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="overlay"></div>
+
+      <div class="hero-container">
+        <!-- LEFT -->
+        <div class="hero-left">
+          <h1>
+            Build <br />
+
+            <span>Digital</span> <br />
+
+            Futures
+          </h1>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="hero-right">
+          <h2>
+            Innovate. Develop. <br />
+            Succeed. Fast.
+          </h2>
+
+          <p>
+            Transform your ideas into cutting-edge web solutions. We craft
+            high-performance websites and applications tailored to your
+            business.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#" class="btn-primary"> Get a Free Quote </a>
+
+            <a href="#" class="btn-secondary" id="openService">
+              Our Services
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+
+    <section id="aboutme" class="about-section hidden-right">
+      <div class="about-left">
+        <p class="about-mini-title">ABOUT ME</p>
+
+        <h2>Crafting Digital Experiences That Drive Results</h2>
+
+        <p class="about-description">
+          Saya adalah web developer dan UI designer yang fokus membuat website
+          modern, responsive, elegan, dan memiliki performa tinggi untuk
+          berbagai kebutuhan digital.
+        </p>
+
+        <div class="about-buttons">
+          <a href="#" class="btn-primary"> Hire Me </a>
+
+          <a href="#" class="btn-secondary"> Download CV </a>
+        </div>
+      </div>
+
+      <div class="about-right">
+        <div class="about-image">
+          <img src="img/foto1.png" />
+        </div>
+
+        <div class="about-cards">
+          <div class="about-card">
+            <i class="fa-solid fa-trophy"></i>
+
+            <div>
+              <h3>3+</h3>
+              <p>Years Experience</p>
+            </div>
+          </div>
+
+          <div class="about-card">
+            <i class="fa-solid fa-rocket"></i>
+
+            <div>
+              <h3>25+</h3>
+              <p>Projects Completed</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT SECTION -->
+
+    <section id="project" class="project-section hidden-left">
+      <div class="project-top">
+        <p class="project-mini-title">MY PROJECTS</p>
+
+        <h2>Selected Works & Creative Projects</h2>
+      </div>
+
+      <div class="project-container">
+        <!-- PROJECT 1 -->
+        <div class="project-card">
+          <img src="https://picsum.photos/600/400?1" />
+
+          <div class="project-content">
+            <p>WEB DESIGN</p>
+
+            <h3>Wedding Invitation Website</h3>
+
+            <a href="#">
+              View Project
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- PROJECT 2 -->
+        <div class="project-card">
+          <img src="https://picsum.photos/600/400?2" />
+
+          <div class="project-content">
+            <p>APPLICATION</p>
+
+            <h3>Family Tree Application</h3>
+
+            <a href="#">
+              View Project
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- PROJECT 3 -->
+        <div class="project-card">
+          <img src="https://picsum.photos/600/400?3" />
+
+          <div class="project-content">
+            <p>GAME DEVELOPMENT</p>
+
+            <h3>Modern Snake Game</h3>
+
+            <a href="#">
+              View Project
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- PROJECT 4 -->
+        <div class="project-card">
+          <img src="https://picsum.photos/600/400?4" />
+
+          <div class="project-content">
+            <p>UI/UX DESIGN</p>
+
+            <h3>Dashboard Admin Modern</h3>
+
+            <a href="#">
+              View Project
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KERJA SAMA -->
+
+    <!-- PROJECT MODAL -->
+
+    <div class="project-modal" id="projectModal">
+      <div class="modal-box">
+        <button class="close-modal" id="closeModal">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <p class="modal-mini-title">START A PROJECT</p>
+
+        <h2>Let's Build Something Amazing</h2>
+
+        <form id="contactForm">
+          <div class="input-box">
+            <input type="text" id="name" placeholder="Your Name" required />
+          </div>
+
+          <div class="input-box">
+            <input
+              type="text"
+              id="project"
+              placeholder="Project Type"
+              required
+            />
+          </div>
+
+          <div class="input-box">
+            <input
+              type="text"
+              id="budget"
+              placeholder="Budget Estimate"
+              required
+            />
+          </div>
+
+          <div class="input-box">
+            <textarea
+              id="message"
+              placeholder="Tell me about your project..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="send-btn">
+            Send Message
+
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- SERVICE MODAL -->
+
+    <div class="service-modal" id="serviceModal">
+      <div class="service-modal-box">
+        <!-- CLOSE -->
+
+        <button class="close-service" id="closeService">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <!-- TITLE -->
+
+        <p class="service-mini-title">WHAT I PROVIDE</p>
+
+        <h2>Services & Solutions</h2>
+
+        <!-- SERVICES -->
+
+        <div class="service-grid">
+          <!-- CARD -->
+
+          <div class="service-item">
+            <div class="service-icon">
+              <i class="fa-solid fa-code"></i>
+            </div>
+
+            <h3>Web Development</h3>
+
+            <p>Membuat website modern, responsive, cepat, dan professional.</p>
+          </div>
+
+          <!-- CARD -->
+
+          <div class="service-item">
+            <div class="service-icon">
+              <i class="fa-solid fa-palette"></i>
+            </div>
+
+            <h3>UI / UX Design</h3>
+
+            <p>Mendesain interface modern, clean, dan nyaman digunakan.</p>
+          </div>
+
+          <!-- CARD -->
+
+          <div class="service-item">
+            <div class="service-icon">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+
+            <h3>Frontend Development</h3>
+
+            <p>
+              Mengembangkan tampilan interaktif menggunakan teknologi modern.
+            </p>
+          </div>
+
+          <!-- CARD -->
+
+          <div class="service-item">
+            <div class="service-icon">
+              <i class="fa-solid fa-layer-group"></i>
+            </div>
+
+            <h3>Custom Website</h3>
+
+            <p>Membuat website sesuai kebutuhan dan identitas client.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer class="footer hidden-right">
+      <div class="footer-top">
+        <div class="footer-logo">
+          <h2>Andi_R.</h2>
+
+          <p>
+            Creating modern digital experiences with clean design and high
+            performance.
+          </p>
+        </div>
+
+        <!-- MENU -->
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+
+          <a href="#">Home</a>
+          <a href="#">About</a>
+          <a href="#">Projects</a>
+          <a href="#">Services</a>
+          <a href="#contac">Contact</a>
+        </div>
+
+        <!-- CONTACT -->
+        <div id="contac" class="footer-contact">
+          <h3>Contact</h3>
+
+          <p>Email : aditya@email.com</p>
+          <p>Phone : +62 812 xxxx xxxx</p>
+          <p>Indonesia</p>
+        </div>
+
+        <!-- SOCIAL -->
+        <div class="footer-social">
+          <h3>Social Media</h3>
+
+          <div class="social-icons">
+            <a href="#">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#">
+              <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a href="#">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+            <a href="#">
+              <i class="fa-brands fa-discord"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- BOTTOM -->
+
+      <div class="footer-bottom">
+        <p>© 2026 Andi_R Portfolio. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      const hiddenElements = document.querySelectorAll(
+        ".hidden-left, .hidden-right",
+      );
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+          }
+        });
+      });
+
+      hiddenElements.forEach((el) => observer.observe(el));
+    </script>
+
+    <script>
+      document
+        .getElementById("contactForm")
+
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          let name = document.getElementById("name").value;
+
+          let project = document.getElementById("project").value;
+
+          let budget = document.getElementById("budget").value;
+
+          let message = document.getElementById("message").value;
+
+          let whatsappMessage = `Halo Andi 👋
+
+Nama: ${name}
+
+Project: ${project}
+
+Budget: ${budget}
+
+Pesan:
+${message}`;
+
+          let phone = "628xxxxxxxxxx";
+
+          let url = `https://wa.me/${phone}?text=${encodeURIComponent(whatsappMessage)}`;
+
+          window.open(url, "_blank");
+        });
+    </script>
+
+    <script>
+      /* OPEN MODAL */
+
+      const openModal = document.getElementById("openModal");
+
+      const projectModal = document.getElementById("projectModal");
+
+      openModal.onclick = () => {
+        projectModal.classList.add("active");
+      };
+
+      /* CLOSE MODAL */
+
+      const closeModal = document.getElementById("closeModal");
+
+      closeModal.onclick = () => {
+        projectModal.classList.remove("active");
+      };
+
+      /* CLOSE OUTSIDE */
+
+      window.onclick = (e) => {
+        if (e.target == projectModal) {
+          projectModal.classList.remove("active");
+        }
+      };
+    </script>
+
+    <script>
+      /* SERVICE MODAL */
+
+      const openService = document.getElementById("openService");
+
+      const serviceModal = document.getElementById("serviceModal");
+
+      const closeService = document.getElementById("closeService");
+
+      /* OPEN */
+
+      openService.onclick = () => {
+        serviceModal.classList.add("active");
+      };
+
+      /* CLOSE */
+
+      closeService.onclick = () => {
+        serviceModal.classList.remove("active");
+      };
+
+      /* CLOSE OUTSIDE */
+
+      window.addEventListener("click", (e) => {
+        if (e.target == serviceModal) {
+          serviceModal.classList.remove("active");
+        }
+      });
+    </script>
+  </body>
+</html>
